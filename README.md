@@ -61,6 +61,7 @@ This project is licensed under the MIT-0 License - feel free to use, modify, and
 
 * **Windows:** Стандартный `curses` не поддерживается Windows из коробки. Перед запуском установите адаптацию библиотеки, выполнив в терминале/командной строке:
   
+  ```bash
   pip install windows-curses
   ```
 
